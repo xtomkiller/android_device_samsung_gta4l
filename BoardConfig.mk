@@ -49,3 +49,7 @@ SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/private
 
 # inherit from the proprietary version
 include vendor/samsung/gta4l/BoardConfigVendor.mk
+
+# Force-disable CFI/LTO for vendor binaries (wpa_supplicant fix)
+BOARD_VENDOR_DISABLE_CFI := true
+BOARD_DISABLE_LTO := true
